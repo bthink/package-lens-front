@@ -82,7 +82,7 @@ export default function Home() {
             npm ↗
           </a>
           <a
-            href="https://github.com/bartoszfink/package-lens"
+            href="https://github.com/bthink/package-lens"
             target="_blank"
             rel="noopener noreferrer"
             className="font-mono text-xs uppercase tracking-widest transition-colors"
